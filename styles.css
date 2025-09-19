@@ -9,3 +9,26 @@ h1{
     color:blueviolet;
     text-align: center;
 }
+body {
+    justify-content:center;
+    display:flex;
+    background-color:black;
+}
+
+.navbar,.navbar-brand, .nav-link {
+    background-color: black;
+   color:white;
+}
+
+a.nav-link:hover {
+    color:white;
+}
+
+.card-text{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.navbar-toggler {
+    color:white;
+    background-color:white;
+}
